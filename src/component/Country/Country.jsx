@@ -1,9 +1,10 @@
 import React, { useState } from "react";
 import "./Country.css";
 
-const Country = ({ country }) => {
+const Country = ({ country, handelVisitedCountries }) => {
   const [visited, setVisited] = useState(false);
   //   console.log(country.population.population);
+  // console.log(handelVisitedCountries);
   const handelVisited = () => {
     // setVisited(visited ? false : true);
     // if (visited) {
@@ -12,6 +13,7 @@ const Country = ({ country }) => {
     //   setVisited(true);
     // }
     setVisited(!visited);
+    handelVisitedCountries(country);
   };
   return (
     <div className={`country ${visited && "country-visited"}`}>
