@@ -2,3 +2,8 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
+.visited-flag-container img {
+  width: 150px;
+  height: 150px;
+  margin-right: 10px;
+}
